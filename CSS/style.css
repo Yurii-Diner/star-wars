@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Poller+One&display=swap');
+
+* {
+    margin: 0;
+}
+
+body {
+    font-family: "Poller One", sans-serif;
+    background-image: url("../Images/sky.jpg");
+    color: #eedb00;
+    background-attachment: fixed;
+}
+
+header, footer {
+    background-color: rgba(60, 69, 67, 0.6);
+}
+
+header {
+    border-radius: 15px 15px 0 0;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3em;
+    padding: 0.5em;
+}
+
+nav {
+    position: fixed;
+    top: 5px;
+    left: 40px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    border: 2px solid black;
+    background-color: rgba(204, 3, 35, 0.5);
+    border-radius: 5px;
+    font-size: 1em;
+    padding: 0.3em 0.6em;
+    cursor: pointer;
+}
+
+.left {
+    float: left;
+    width: 25%;
+    margin: 0.3rem 1.2rem 0 0;
+}
+
+.left img {
+    box-shadow: 0.6rem 0.6rem 0.6rem gray;
+}
+
+.right {
+    float: right;
+    width: 50%;
+    border: 1px solid #eedb00;
+    border-radius: 0 0 15px 15px;
+    margin: 0.3rem 0 0 0.6rem;
+}
+
+img {
+    width: 100%;
+}
+
+.far-galaxy {
+    font-size: 1.8em;
+    letter-spacing: 0.1em;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+footer {
+    clear: both;
+    height: 6em;
+    border-radius: 0 0 15px 15px;
+}
+
+.button {
+    display: inline-block;
+    border: 2px solid black;
+    background-color: rgba(204, 3, 35, 0.5);
+    border-radius: 5px;
+    font-size: 1em;
+    padding: 0.3em 0.6em;
+    cursor: pointer;
+    margin-left: 20%;
+    margin-top: 2.2em;
+}
+
+.leftpictures{
+    float: left;
+    width: 32%;
+    margin: 1% 0 1% 1%;
+}
+.centerpictures {
+    float: left;
+    width: 32%;
+    margin: 1% 0 1% 1%;
+}
+.rightpictures{
+    float: left;
+    width: 32%;
+    margin: 1% 0 1% 1%;
+}
